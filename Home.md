@@ -1,12 +1,14 @@
-Welcome to the LMIS wiki!
+# Welcome to the LMIS wiki!
+
+***
 
 LMIS stands for Labor Market Information System 
 
 Where it generally contribute to the following pillars
 
-1- Recruiting graduates / job seekers by employers (connected with training/career guidance/education)
-2- Training services connected to employers / job seekers (also intelligent to give advise on training) 
-4- Career guidance and counselling (online and face to face) connected to training and job seeking / employers
+1. Recruiting graduates / job seekers by employers (connected with training/career guidance/education)
+1. Training services connected to employers / job seekers (also intelligent to give advise on training) 
+1. Career guidance and counselling (online and face to face) connected to training and job seeking / employers
 
 Important notes
 
